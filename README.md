@@ -2,8 +2,8 @@
 
 REST API behind **ParkNairobi**, a smart-parking platform for Kenyan towns: real-time bay
 availability, GPS-based parking search, bookings, M-Pesa payments and IoT sensor events.
-The web client lives in [Park-Nairobi-Frontend](https://github.com/ray100-art/Park-Nairobi-Frontend)
-([live demo](https://ray100-art.github.io/Park-Nairobi-Frontend/)).
+The web client lives in [Park-Nairobi-Frontend](https://github.com/briandungu/Park-Nairobi-Frontend)
+([live demo](https://parknairobi.netlify.app/)).
 
 ## Highlights
 

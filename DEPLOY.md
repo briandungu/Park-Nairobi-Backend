@@ -30,8 +30,8 @@ MyProjects/
 **1. Clone both repos on the server**
 
 ```bash
-git clone https://github.com/ray100-art/Park-Nairobi-Backend.git car-parking
-git clone https://github.com/ray100-art/Park-Nairobi-Frontend.git car-parking-ui
+git clone https://github.com/briandungu/Park-Nairobi-Backend.git car-parking
+git clone https://github.com/briandungu/Park-Nairobi-Frontend.git car-parking-ui
 ```
 
 **2. Configure environment**
